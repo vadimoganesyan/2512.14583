@@ -1,0 +1,24 @@
+cff-version: 1.0.0
+message: "Software used to generate all the data of the paper: arXiv:2512.14583v1"
+authors:
+  - family-names: Lema
+    given-names: Cesar
+    orcid: ---
+  - family-names: Bou-Comas
+  given-names: Aleix
+  orcid: https://orcid.org/0000-0002-1148-4341
+  - family-names: Acharya
+  given-names: Atithi
+  orcid: ---
+  - family-names: Ogganesyan
+  given-names: Vadim
+  orcid: ---
+  - family-names: Sengupta
+    given-names: Anirvan
+    orcid: ---
+title: "Reading Qubits with Sequential Weak Measurements: Limits of Information Extraction"
+version: 1.0.0
+identifiers:
+  - type: doi
+    value: %%%%
+date-released: 2025-12-16
